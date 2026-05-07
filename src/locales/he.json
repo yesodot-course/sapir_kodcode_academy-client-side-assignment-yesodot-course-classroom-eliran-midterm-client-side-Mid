@@ -1,0 +1,211 @@
+{
+  "common": {
+    "loading": "⏳ טוען...",
+    "loading_icon": "⏳",
+    "error": "❌ שגיאה",
+    "save": "שמור",
+    "cancel": "ביטול",
+    "delete": "🗑️ מחק",
+    "edit": "✏️ ערוך",
+    "search": "🔍 חפש...",
+    "no_results": "לא נמצאו תוצאות.",
+    "success": "✅ הצלחנו!",
+    "click_to_close": "לחץ לסגירה",
+    "collapse": "כווץ",
+    "quantity_prefix": "×",
+    "box_icon": "📦",
+    "link_icon": "🔗",
+    "supplier_icon": "🏭",
+    "tag_icon": "🏷️",
+    "cart_icon": "🛒",
+    "location_icon": "📍",
+    "arrow_up": "▲",
+    "arrow_down": "▼",
+    "remove_icon": "🗑️",
+    "upload_icon": "📁",
+    "save_icon": "💾",
+    "create_icon": "✅"
+  },
+  "errors": {
+    "network_error": "שגיאת רשת",
+    "order_failed": "שגיאה בביצוע ההזמנה",
+    "item_not_found": "פריט לא נמצא",
+    "supplier_not_found": "ספק לא נמצא",
+    "saving_failed": "שגיאה בשמירה",
+    "deleting_failed": "שגיאה במחיקה",
+    "loading_failed": "שגיאה בטעינת הנתונים. וודא שהשרת פועל.",
+    "upload_failed": "שגיאה בהעלאת התמונה"
+  },
+  "navbar": {
+    "store_name": "MyStore",
+    "cart": "עגלה",
+    "admin": "ניהול",
+    "dark_mode": "מצב כהה",
+    "light_mode": "מצב בהיר",
+    "icons": {
+      "logo": "🛒",
+      "admin": "⚙️",
+      "cart": "🛒",
+      "dark": "🌙",
+      "light": "☀️"
+    }
+  },
+  "home": {
+    "search_placeholder": "🔍 חפש מוצר לפי שם...",
+    "results_for": "תוצאות עבור \"{{query}}\" ({{count}})",
+    "all_products": "כל המוצרים ({{count}})",
+    "loading_products": "טוען מוצרים...",
+    "no_products": "לא נמצאו מוצרים."
+  },
+  "details": {
+    "loading": "טוען מוצר...",
+    "not_found": "מוצר לא נמצא.",
+    "back": "← חזרה לחנות",
+    "supplier": "ספק: {{name}}",
+    "in_stock": "✅ במלאי: {{count}}",
+    "out_of_stock": "❌ אזל המלאי",
+    "quantity": "כמות:",
+    "add_to_cart": "🛒 הוסף לעגלה"
+  },
+  "cart": {
+    "title": "🛒 העגלה שלך",
+    "empty": "העגלה ריקה.",
+    "checkout": "✅ בצע הזמנה",
+    "processing": "מעבד...",
+    "address_placeholder": "כתובת למשלוח *",
+    "min_length_error": "הכתובת חייבת להכיל לפחות 5 תווים",
+    "order_success": "✅ ההזמנה בוצעה בהצלחה!",
+    "items_count": "פריטים ({{count}})",
+    "total": "סה\"כ",
+    "summary_title": "סיכום הזמנה",
+    "continue_shopping": "🛍️ המשך בקניות",
+    "clear_cart": "🗑️ נקה עגלה",
+    "max_unique_error": "מקסימום 10 פריטים שונים בהזמנה",
+    "max_total_error": "מקסימום 50 פריטים בסה\"כ",
+    "recommendations_title": "💡 אולי תאהב גם"
+  },
+  "admin": {
+    "title": "⚙️ ממשק ניהול",
+    "subtitle": "ניהול מוצרים, ספקים, הזמנות ואנליטיקה",
+    "tabs": {
+      "items": "📦 פריטים",
+      "suppliers": "🏭 ספקים",
+      "orders": "🛒 הזמנות",
+      "analysis": "📊 אנליטיקה"
+    },
+    "items": {
+      "edit_title": "✏️ עריכת פריט",
+      "new_title": "➕ פריט חדש",
+      "search_placeholder": "🔍 חפש פריט...",
+      "new_btn": "➕ פריט חדש",
+      "loading": "⏳ טוען פריטים...",
+      "table": {
+        "image": "תמונה",
+        "name": "שם",
+        "category": "קטגוריה",
+        "supplier": "ספק",
+        "price": "מחיר ₪",
+        "stock": "מלאי",
+        "actions": "פעולות"
+      },
+      "confirm_delete": "האם למחוק את \"{{name}}\"?",
+      "update_success": "✅ הפריט עודכן בהצלחה",
+      "create_success": "✅ פריט חדש נוצר בהצלחה",
+      "form": {
+        "confirm_cancel": "יש שינויים שלא נשמרו. האם אתה בטוח שברצונך לסגור?",
+        "name_label": "שם פריט *",
+        "name_select_placeholder": "— בחר שם פריט —",
+        "name_no_items": "לספק אין פריטים רשומים",
+        "name_select_first": "בחר ספק תחילה",
+        "name_match_hint": "השם חייבת להיות זהה לשם פריט אצל הספק",
+        "price_label": "מחיר (₪) *",
+        "price_min_hint": "מינימום: ₪{{min}} (מחיר ספק × {{factor}})",
+        "stock_label": "כמות במלאי *",
+        "category_label": "קטגוריה *",
+        "category_placeholder": "למשל: אלקטרוניקה",
+        "supplier_label": "ספק *",
+        "supplier_placeholder": "— בחר ספק —",
+        "supplier_edit_lock": "לא ניתן לשנות ספק בעריכה",
+        "image_label": "קישור לתמונה (אופציונלי)",
+        "image_placeholder": "https://... או העלה קובץ ←",
+        "upload_btn": "העלה",
+        "upload_title": "העלאת תמונה מהמחשב",
+        "uploading_cloud": "⏳ מעלה לענן...",
+        "image_preview": "תצוגה מקדימה",
+        "desc_label": "תיאור (אופציונלי)",
+        "desc_placeholder": "תיאור קצר של המוצר...",
+        "submit_saving": "שומר...",
+        "submit_save": "💾 שמור שינויים",
+        "submit_create": "✅ צור פריט"
+      }
+    },
+    "orders": {
+      "count": "{{count}} הזמנות",
+      "loading": "⏳ טוען הזמנות...",
+      "no_orders": "אין הזמנות עדיין.",
+      "summary": "{{count}} פריטים | רווח: {{profit}}",
+      "show_items": "הצג פריטים",
+      "empty_order": "אין פריטים בהזמנה",
+      "error_loading": "❌ שגיאה בטעינת הזמנות. וודא שהשרת פועל."
+    },
+    "suppliers": {
+      "count": "{{count}} ספקים",
+      "search_placeholder": "🔍 חפש ספק...",
+      "new_btn": "➕ ספק חדש",
+      "loading": "⏳ טוען ספקים...",
+      "no_items": "אין פריטים רשומים לספק זה",
+      "remove_item": "הסר מהקטלוג",
+      "name_label": "שם הספק *",
+      "name_placeholder": "שם הספק",
+      "table": {
+        "item_name": "שם פריט",
+        "supplier_price": "מחיר ספק ₪",
+        "min_retail": "מינ׳ קמעוני ₪"
+      },
+      "add_item": {
+        "title": "הוסף פריט לקטלוג",
+        "name_placeholder": "שם הפריט...",
+        "price_placeholder": "מחיר ספק...",
+        "submit_btn": "הוסף",
+        "price_error": "המחיר חייב להיות גדול מ-0"
+      }
+    }
+  },
+  "analysis": {
+    "inventory_title": "מלאי החנות",
+    "total_products": "סה״כ פריטים בחנות",
+    "unique_items": "פריטים ייחודיים",
+    "low_stock": "עומדים להיגמר (מלאי < {{threshold}})",
+    "healthy_stock": "מלאי תקין",
+    "out_of_stock": "אזלו מהמלאי",
+    "all_in_stock": "ללא פריטים חסרים",
+    "items_left": "{{count}} נשארו",
+    "out_of_stock_badge": "אזל",
+    "icons": {
+      "inventory": "📦",
+      "low_stock": "🛍️",
+      "warning": "⚠️",
+      "success": "✅",
+      "danger": "❌",
+      "oos": "🚫"
+    }
+  },
+  "filter": {
+    "all_categories": "כל הקטגוריות",
+    "all_suppliers": "כל הספקים",
+    "min_price": "מחיר מינימום",
+    "max_price": "מחיר מקסימום",
+    "sort": "מיון",
+    "price_asc": "מחיר ↑",
+    "price_desc": "מחיר ↓",
+    "name_asc": "שם A→Z",
+    "name_desc": "שם Z→A",
+    "reset": "נקה"
+  },
+  "product": {
+    "added_to_cart": "✅ {{name}} נוסף לעגלה",
+    "out_of_stock": "אזל המלאי",
+    "add": "הוסף",
+    "in_stock": "במלאי: {{count}}"
+  }
+}

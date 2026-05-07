@@ -1,0 +1,406 @@
+/* ─── Dashboard wrapper ──────────────────────────────────────────────────── */
+.dashboard {
+  direction: rtl;
+  text-align: right;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  animation: fadeIn 0.2s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(6px); }
+  to   { opacity: 1; transform: none; }
+}
+
+/* ─── Header ─────────────────────────────────────────────────────────────── */
+.dashHeader {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.dashTitle {
+  margin: 0 0 0.2rem;
+  font-size: 1.3rem;
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+.dashSub {
+  color: var(--text-muted);
+  font-size: 0.85rem;
+  margin: 0;
+}
+
+.refreshBtn {
+  background: transparent;
+  border: 1px solid var(--border);
+  color: var(--text-secondary);
+  padding: 0.5rem 1.1rem;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  font-family: inherit;
+  transition: all 0.15s;
+  white-space: nowrap;
+}
+.refreshBtn:hover {
+  background: var(--bg-inner);
+  border-color: var(--text-muted);
+  color: var(--text-primary);
+}
+
+/* ─── Grid rows ──────────────────────────────────────────────────────────── */
+.row3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}
+
+.row2 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+}
+
+@media (max-width: 900px) {
+  .row3 { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 580px) {
+  .row3, .row2 { grid-template-columns: 1fr; }
+}
+
+/* ─── Stat Card ──────────────────────────────────────────────────────────── */
+.card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 1.25rem 1.4rem;
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  position: relative;
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  transition: all 0.2s;
+}
+.card:hover {
+  transform: translateY(-2px);
+  border-color: var(--accent);
+}
+
+/* ── Accent variants ── */
+.green  { border-color: rgba(21, 128, 61, 0.2); }
+.green .cardIcon  { color: #16a34a; }
+.green .cardValue { color: #16a34a; }
+.green::before { background: rgba(34,197,94,0.04); }
+
+.red    { border-color: rgba(220, 38, 38, 0.2); }
+.red .cardIcon  { color: #dc2626; }
+.red .cardValue { color: #dc2626; }
+.red::before { background: rgba(220,38,38,0.04); }
+
+.purple { border-color: rgba(147, 51, 234, 0.2); }
+.purple .cardIcon  { color: #9333ea; }
+.purple .cardValue { color: #9333ea; }
+.purple::before { background: rgba(168,85,247,0.04); }
+
+.blue   { border-color: rgba(37, 99, 235, 0.2); }
+.blue .cardIcon  { color: #2563eb; }
+.blue .cardValue { color: #2563eb; }
+.blue::before { background: rgba(59,130,246,0.04); }
+
+.gold   { border-color: rgba(217, 119, 6, 0.2); }
+.gold .cardIcon  { color: #d97706; }
+.gold .cardValue { color: #d97706; }
+.gold::before { background: rgba(245,158,11,0.04); }
+
+/* subtle glow background layer */
+.card::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+}
+
+.cardIcon {
+  font-size: 2rem;
+  flex-shrink: 0;
+  margin-top: 0.1rem;
+  filter: drop-shadow(0 0 8px currentColor);
+}
+
+.cardBody {
+  flex: 1;
+  min-width: 0;
+}
+
+.cardLabel {
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+  margin: 0 0 0.35rem;
+  line-height: 1.4;
+}
+
+.cardValue {
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin: 0 0 0.2rem;
+  line-height: 1.2;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  color: var(--text-primary);
+}
+
+.cardSub {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  margin: 0;
+}
+
+.cardError {
+  font-size: 0.88rem;
+  color: var(--text-muted);
+  margin: 0;
+  font-style: italic;
+}
+
+.errorCard {
+  justify-content: center;
+  align-items: center;
+  padding: 2rem;
+}
+
+/* ─── Margin badge ───────────────────────────────────────────────────────── */
+.marginBadge {
+  position: absolute;
+  top: 0.75rem;
+  left: 0.75rem;
+  font-size: 0.7rem;
+  font-weight: 700;
+  padding: 0.2rem 0.55rem;
+  border-radius: 100px;
+}
+
+.badgeGreen {
+  background: rgba(34,197,94,0.1);
+  color: #16a34a;
+  border: 1px solid rgba(34,197,94,0.2);
+}
+
+.badgeRed {
+  background: rgba(220,38,38,0.1);
+  color: #dc2626;
+  border: 1px solid rgba(220,38,38,0.2);
+}
+
+/* ─── Section divider ────────────────────────────────────────────────────── */
+.sectionTitle {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  padding-bottom: 0.6rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.sectionNote {
+  font-size: 0.78rem;
+  font-weight: 400;
+  color: var(--text-muted);
+}
+
+/* ─── Supplier Spend Table ───────────────────────────────────────────────── */
+.tableWrap {
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  overflow: hidden;
+  box-shadow: var(--shadow);
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+  background: var(--bg-card);
+}
+
+.table th {
+  background: var(--bg-inner);
+  color: var(--text-secondary);
+  font-weight: 600;
+  padding: 0.7rem 1rem;
+  text-align: right;
+  border-bottom: 1px solid var(--border);
+}
+
+.table td {
+  padding: 0.75rem 1rem;
+  color: var(--text-primary);
+  border-bottom: 1px solid var(--border);
+  vertical-align: middle;
+  text-align: right;
+}
+
+.table tbody tr:last-child td { border-bottom: none; }
+.table tbody tr:hover { background: var(--bg-inner); }
+
+.rank {
+  width: 3rem;
+  text-align: center;
+  font-size: 1.1rem;
+}
+
+.supplierName {
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+.amount {
+  color: var(--accent);
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.shareCell {
+  min-width: 160px;
+}
+
+.shareBar {
+  height: 6px;
+  background: var(--bg-inner);
+  border-radius: 100px;
+  overflow: hidden;
+  margin-bottom: 0.3rem;
+  border: 1px solid var(--border);
+}
+
+.shareFill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--accent), #9333ea);
+  border-radius: 100px;
+  transition: width 0.6s ease;
+}
+
+.shareLabel {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+}
+
+.tableError {
+  text-align: center;
+  color: var(--accent);
+  padding: 1.5rem;
+  font-size: 0.9rem;
+}
+
+.emptyMsg {
+  text-align: center;
+  color: var(--text-muted);
+  padding: 2rem;
+  font-size: 0.9rem;
+}
+
+/* ─── Skeleton ───────────────────────────────────────────────────────────── */
+.skeleton {
+  background: linear-gradient(
+    90deg,
+    var(--bg-card) 25%,
+    var(--bg-inner) 50%,
+    var(--bg-card) 75%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 1.4s infinite;
+  min-height: 100px;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+}
+
+@keyframes shimmer {
+  0%   { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+
+.skeletonRow {
+  height: 48px;
+  background: linear-gradient(
+    90deg,
+    var(--bg-card) 25%,
+    var(--bg-inner) 50%,
+    var(--bg-card) 75%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 1.4s infinite;
+  border-bottom: 1px solid var(--border);
+}
+.skeletonRow:last-child { border-bottom: none; }
+
+/* ─── Error Boundary fallback ────────────────────────────────────────────── */
+.boundaryError {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 3rem 2rem;
+  border: 1px solid rgba(220, 38, 38, 0.2);
+  border-radius: 14px;
+  background: rgba(220, 38, 38, 0.05);
+  text-align: center;
+  direction: rtl;
+  color: #dc2626;
+  font-size: 1rem;
+}
+
+.boundaryMsg {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  margin: 0;
+}
+
+/* ─── Low-stock list (inside inventory cards) ────────────────────────────── */
+.lowStockList {
+  list-style: none;
+  padding: 0;
+  margin: 0.4rem 0 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  max-height: 110px;
+  overflow-y: auto;
+}
+
+.lowStockItem {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  font-size: 0.78rem;
+  color: var(--text-secondary);
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 0.2rem;
+}
+.lowStockItem:last-child { border-bottom: none; }
+
+.lowStockBadge {
+  background: rgba(217, 119, 6, 0.1);
+  color: #d97706;
+  border: 1px solid rgba(217, 119, 6, 0.2);
+  border-radius: 100px;
+  padding: 0.1rem 0.5rem;
+  font-size: 0.72rem;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.badgeOos {
+  background: rgba(220, 38, 38, 0.1);
+  color: #dc2626;
+  border-color: rgba(220, 38, 38, 0.2);
+}
